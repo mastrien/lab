@@ -8,6 +8,7 @@ export function renderFooter() {
       <p class="text-xs text-slate-500 dark:text-slate-500 font-medium">
         &copy; 2026 mastrien. Built in Termux.
       </p>
+      <p class="mt-2 text-xs text-slate-500 dark:text-slate-500">Este site usa o Cloudflare Web Analytics para contar visitas, sem cookies nem rastreamento pessoal.</p>
     </div>
   `;
   return footer;

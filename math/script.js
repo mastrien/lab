@@ -457,6 +457,7 @@ const App = () => {
                     <p className="text-xs text-slate-400 font-medium">
                         &copy; 2026 mastrien. Built in Termux.
                     </p>
+                    <p className="text-xs text-slate-400">Este site usa o Cloudflare Web Analytics para contar visitas, sem cookies nem rastreamento pessoal.</p>
                 </div>
             </footer>
         </div>

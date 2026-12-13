@@ -196,6 +196,7 @@ export default function App() {
           <span className="flex items-center gap-1">
             <span>Privacidade total: dados processados e mantidos apenas localmente</span>
           </span>
+          <span>Este site usa o Cloudflare Web Analytics para contar visitas, sem cookies nem rastreamento pessoal.</span>
         </div>
       </footer>
 
